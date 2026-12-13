@@ -9,12 +9,12 @@
   "target": "agent-native-datasets",
   "path": "README.md",
   "first_published": "2026-04-25",
-  "revised": "2026-09-18",
-  "version": "1.0.1",
-  "tag": "v1.0.1",
-  "record_sha256": "8b1a9ce229d4befd5ceb78bbe9c42389531159a0d8c4af9be7972b591e6f09c0",
-  "doi": "10.5281/zenodo.19754393",
-  "citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval. Zenodo. https://doi.org/10.5281/zenodo.19754393",
+  "revised": "2026-12-11",
+  "version": "1.0.2",
+  "tag": "v1.0.2",
+  "record_sha256": "6812eaccbe7d7ff1a311ecc49efd9dae6af715d011951eeb9e900f9d1c908ae6",
+  "doi": "10.5281/zenodo.25075502",
+  "citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25075502",
   "history": [
     {
       "version": "1.0.0",
@@ -32,25 +32,43 @@
         "measured"
       ],
       "reason": "presentation: dates rendered as ISO 8601; citation metadata added"
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-12-11",
+      "kind": "patch",
+      "changed": [
+        "abstract",
+        "authors",
+        "bibtex",
+        "doi",
+        "measured",
+        "pdf url",
+        "plain citation",
+        "revision date from 2026-09-18 to 2026-12-11",
+        "versions",
+        "zenodo record url"
+      ],
+      "reason": "paper version 1.1: product names and the site domain updated, no measured number changed; new version DOI"
     }
   ],
   "record": {
     "title": "Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval",
     "description": "Schema, licensing, and distribution patterns for datasets that are read by LLM agents rather than crawled by search engines. Proposes agent-native dataset design as a category distinct from training corpora and traditional research datasets.",
-    "measured": "Published 2026-04-25. Preprint on Zenodo; evaluation code is private, available on request.",
+    "measured": "Published 2026-04-25; version 1.1 published 2026-12-11, names updated, no measured number changed. Preprint on Zenodo; evaluation code is private, available on request.",
     "authors": [
       {
         "givenNames": "Justin",
         "familyNames": "Bartak",
         "orcid": "0009-0005-2615-3624",
-        "affiliation": "Purecraft LLC"
+        "affiliation": "Orbyt Labs (Purecraft LLC)"
       }
     ],
     "publication_date": "2026-04-25",
-    "revised": "2026-09-18",
+    "revised": "2026-12-11",
     "abstract": [
       "Public datasets were designed for a world of indexable web search: crawlable, HTML-rendered, and optimized for human analyst retrieval via traditional search engines. LLM-mediated retrieval introduces a distinct consumption pattern, agent-driven, tool-call native, citation-dependent, and structurally sensitive to machine-readable metadata, that existing design conventions do not address. We propose agent-native dataset design as a distinct category of publishing practice, complementary to but separate from training-corpus datasets (Common Crawl, LAION, The Pile) and traditional research datasets (BLS OES, ICPSR, UCI ML Repository).",
-      "We articulate six design principles for retrieval-optimized data, machine-readability first, license clarity, multi-surface distribution, schema completeness, entity grounding, and citation affordances, and instantiate each principle in Orbyt Intelligence, a free (CC BY 4.0) U.S. compensation dataset covering 3,445 roles across 81 metropolitan areas.",
+      "We articulate six design principles for retrieval-optimized data, machine-readability first, license clarity, multi-surface distribution, schema completeness, entity grounding, and citation affordances, and instantiate each principle in Salary Intelligence, a free (CC BY 4.0) U.S. compensation dataset covering 3,445 roles across 81 metropolitan areas.",
       "We conduct an empirical retrieval evaluation across five LLM vendors (Anthropic, OpenAI, Google, Perplexity, xAI) in ten configurations, issuing 50 stratified compensation queries (500 responses) plus a 100-query Orbyt-targeted follow-up (1,000 responses).",
       "The headline empirical finding is that schema completeness and CC BY 4.0 licensing are necessary, not sufficient, for retrieval discovery: they qualify a dataset for citation candidacy but do not, alone, overcome the link-graph and click-signal advantage that two specific concentration incumbents (Glassdoor for factual queries, BuiltIn for broader compensation queries) accumulated over decade-plus histories.",
       "We support this with: a retrieval-mode effect (0% URL citation rate without retrieval rising to 70-100% with retrieval, paired t(49) ≤ -8.9, p < 10⁻¹¹); approximately 4× cross-vendor citation-volume spread at constant model family; source concentration (top five = 68% of named-source mentions); and four pre-registered hypothesis tests on the targeted corpus at α = 0.0125 (Bonferroni-corrected): H1 and H2 (predicted Orbyt-over-baseline uplift) rejected in the opposite direction at six of eight retrieval cells, H3 and H4 (within-Orbyt schema effects) supported where retrieval discovers Orbyt at non-floor rates.",
@@ -93,17 +111,30 @@
       "label": "CC BY 4.0",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "plain_citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval. Zenodo. https://doi.org/10.5281/zenodo.19754393",
-    "bibtex": "@misc{bartak2026agentnative,\n  author    = {Bartak, Justin},\n  title     = {Agent-Native Dataset Design: Schema, Licensing,\n              and Distribution Patterns for {LLM} Retrieval},\n  year      = {2026},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.19754393},\n  url       = {https://doi.org/10.5281/zenodo.19754393}\n}",
+    "plain_citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25075502",
+    "bibtex": "@misc{bartak2026agentnative,\n  author    = {Bartak, Justin},\n  title     = {Agent-Native Dataset Design: Schema, Licensing,\n              and Distribution Patterns for {LLM} Retrieval},\n  year      = {2026},\n  version   = {1.1},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.25075502},\n  url       = {https://doi.org/10.5281/zenodo.25075502}\n}",
     "references": [
       {
         "title": "Orbyt Intelligence Annual Compensation Report 2026",
         "doi": "10.5281/zenodo.19653006"
       }
     ],
-    "doi": "10.5281/zenodo.19754393",
+    "doi": "10.5281/zenodo.25075502",
     "concept_doi": "10.5281/zenodo.19754392",
-    "zenodo_record_url": "https://zenodo.org/records/19754393",
-    "pdf_url": "https://www.orbytlabs.ai/research/agent-native-datasets/agent-native-dataset-design.pdf"
+    "versions": [
+      {
+        "version": "1.0",
+        "doi": "10.5281/zenodo.19754393",
+        "date": "2026-04-25"
+      },
+      {
+        "version": "1.1",
+        "doi": "10.5281/zenodo.25075502",
+        "date": "2026-12-11",
+        "change": "Product names, the site domain and the company name updated, and presentation only; no measured number changed."
+      }
+    ],
+    "zenodo_record_url": "https://zenodo.org/records/25075502",
+    "pdf_url": "https://www.orbytlabs.ai/research/agent-native-datasets/agent-native-dataset-design-v1.1.pdf"
   }
 }

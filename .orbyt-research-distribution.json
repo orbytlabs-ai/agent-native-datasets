@@ -5,11 +5,11 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "ccee2fed806855ac36bcfb331cdb06b111c8c68994fbd8bf08b82dabb788e983"
+      "sha256": "8841d97c2e4ac14d3bdc6cd4331cea6101dd9b08a9b205680400164f3a9c88f9"
     },
     {
       "path": "CITATION.cff",
-      "sha256": "ebc04b8927c4594d2bd5d582d8c44e21f1051b3994986a26acdbdd15e346d174"
+      "sha256": "a0b6e1e0d213e68fb7fd7f8957336c347751afd1432509c9c1aa771637b378c9"
     },
     {
       "path": "LICENSE",
@@ -17,11 +17,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "365bc1cd800f9ac137bfb0f9bf51574e935dc380c73ed2036f1a05c01739c9bc"
+      "sha256": "72e211f17cd8f51f773d0ea71cfda9555fcab65d7f08d90f3bf393516df784d2"
     },
     {
       "path": "metadata.json",
-      "sha256": "5e0a5c5a5a795277c568a22e2b90c7dc04c362de7cd701828b103ae85fabbc8b"
+      "sha256": "f44f3fa4dc987c580187e9fd280056a156507cf474badb295efe4699a5176000"
     }
   ]
 }
